@@ -1,0 +1,148 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #2193b0, #6dd5ed);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 430px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1 {
+    color: #176b87;
+}
+
+.subtitle {
+    color: #777;
+    margin: 10px 0 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #2193b0;
+}
+
+.search-box button {
+    padding: 13px 17px;
+    background: #2193b0;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.search-box button:hover {
+    background: #176b87;
+}
+
+#message {
+    margin-top: 15px;
+    color: #d33;
+    font-size: 14px;
+}
+
+.weather-card {
+    margin-top: 25px;
+}
+
+.weather-card h2 {
+    color: #333;
+    font-size: 23px;
+}
+
+.weather-icon {
+    font-size: 65px;
+    margin: 15px;
+}
+
+#temperature {
+    font-size: 48px;
+    color: #2193b0;
+}
+
+#condition {
+    color: #666;
+    margin: 10px 0 25px;
+    font-size: 18px;
+}
+
+.weather-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.detail {
+    background: #eaf8fc;
+    padding: 18px 10px;
+    border-radius: 12px;
+}
+
+.detail span {
+    font-size: 25px;
+}
+
+.detail h3 {
+    margin: 8px 0;
+    color: #176b87;
+    font-size: 17px;
+}
+
+.detail p {
+    color: #666;
+    font-size: 13px;
+}
+
+.updated {
+    margin-top: 20px;
+    font-size: 12px;
+    color: #777;
+}
+
+footer {
+    margin-top: 25px;
+    color: #777;
+    font-size: 12px;
+}
+
+@media (max-width: 400px) {
+    .container {
+        padding: 20px;
+    }
+
+    .search-box button {
+        padding: 12px;
+    }
+}

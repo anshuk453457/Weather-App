@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🌤 Weather App</h1>
+        <p class="subtitle">Check Live Weather Anywhere</p>
+
+        <!-- Search Section -->
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city, state or country..."
+            >
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="message"></p>
+
+        <!-- Weather Details -->
+        <div class="weather-card" id="weatherCard">
+
+            <h2 id="cityName">New Delhi, India</h2>
+
+            <div class="weather-icon" id="weatherIcon">☀️</div>
+
+            <h1 id="temperature">28°C</h1>
+
+            <p id="condition">Sunny</p>
+
+            <div class="weather-details">
+
+                <div class="detail">
+                    <span>💧</span>
+                    <h3 id="humidity">60%</h3>
+                    <p>Humidity</p>
+                </div>
+
+                <div class="detail">
+                    <span>💨</span>
+                    <h3 id="wind">12 km/h</h3>
+                    <p>Wind Speed</p>
+                </div>
+
+                <div class="detail">
+                    <span>🌡️</span>
+                    <h3 id="feels">30°C</h3>
+                    <p>Feels Like</p>
+                </div>
+
+                <div class="detail">
+                    <span>📊</span>
+                    <h3 id="pressure">1013 hPa</h3>
+                    <p>Pressure</p>
+                </div>
+
+            </div>
+
+            <p class="updated" id="updated"></p>
+
+        </div>
+
+        <footer>
+            Created by Anshu | Live Weather App
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
